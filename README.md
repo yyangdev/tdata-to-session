@@ -1,4 +1,4 @@
-```txt
+
 # TData to Session Converter
 
 Конвертер папки tdata (Telegram Desktop) в .session для Telethon.
@@ -47,4 +47,3 @@ username: @sergey
 ## Лицензия
 
 MIT
-```
